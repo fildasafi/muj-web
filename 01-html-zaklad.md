@@ -13,28 +13,28 @@
 ### Git a GitHub
 > 🚀 Jak na to: [návod krok za krokem](00-navod-github.md)
 
-- [ ] Mám účet na GitHubu
-- [ ] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
-- [ ] Umím do něj commitnout a pushnout
-- [ ] Mám zapnuté GitHub Pages a web se mi zobrazuje online
-- [ ] Mám alespoň **5 commitů** se srozumitelnou zprávou
+- [x] Mám účet na GitHubu
+- [x] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
+- [x] Umím do něj commitnout a pushnout
+- [x] Mám zapnuté GitHub Pages a web se mi zobrazuje online
+- [x] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
 ### Struktura stránek
-- [ ] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
-- [ ] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
-- [ ] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
-- [ ] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
+- [x] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
+- [x] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
+- [x] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
+- [x] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
 
 ### Obsah
-- [ ] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
-- [ ] Texty jsou rozdělené do odstavců `<p>`
-- [ ] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
+- [x] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
+- [x] Texty jsou rozdělené do odstavců `<p>`
+- [x] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
 
 ### Tabulka
-- [ ] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
-- [ ] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
-- [ ] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
-- [ ] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
+- [x] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
+- [x] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
+- [x] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
+- [x] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
 
 > 💡 Tip: tabulka se hodí na menu s cenami, postavy a jejich vlastnosti, díly seriálu, otevírací dobu… Dlouhý text o jedné věci do tabulky nepatří, ten patří do odstavce.
 
@@ -43,15 +43,15 @@
 > - `colspan` (přes více **sloupců**): nadpis *Statistiky* nad sloupci síla / rychlost / životy, řádek *Řada 2* přes celou šířku tabulky, poznámka *Zavřeno* přes všechny časy v otevírací době
 
 ### Odkazy
-- [ ] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
-- [ ] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
-- [ ] Alespoň **1 odkaz na e-mail** (`mailto:`)
-- [ ] Všechny odkazy fungují, žádný nevede „do prázdna“
+- [x] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
+- [x] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
+- [x] Alespoň **1 odkaz na e-mail** (`mailto:`)
+- [x] Všechny odkazy fungují, žádný nevede „do prázdna“
 
 ### Obrázky
-- [ ] Na webu jsou alespoň **2 obrázky** (`<img>`)
-- [ ] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
-- [ ] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
+- [x] Na webu jsou alespoň **2 obrázky** (`<img>`)
+- [x] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
+- [x] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
 - [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
