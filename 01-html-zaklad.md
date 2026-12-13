@@ -52,15 +52,15 @@
 - [x] Na webu jsou alespoň **2 obrázky** (`<img>`)
 - [x] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
 - [x] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
-- [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
+- [x] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
 
 ### Validace
 Prohlížeč ti zobrazí stránku, i když je v ní chyba. Jiné prohlížeče, vyhledávače nebo čtečky pro nevidomé si s ní ale nemusí poradit. Proto se HTML kontroluje **validátorem**.
 
-- [ ] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
-- [ ] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
+- [x] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
+- [x] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
 
 ---
 
