@@ -77,7 +77,7 @@ Tagy `<video>` a `<audio>` jsme v hodině neprobírali. Vyber si **jeden z nich*
 - [x] Na jedné stránce je vložené video (`<video>`) **nebo** audio (`<audio>`)
 - [x] Přehrávač má ovládací prvky (play, pauza, hlasitost)
 - [x] Soubor je uložený ve složce `media/` a má **maximálně 25 MB**
-- [ ] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
+- [x] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
 
 Příklad:
 ```html
@@ -93,8 +93,8 @@ Příklad:
 
 Stránku jde rozdělit na části i tagy, které popisují, **co** daná část je.
 
-- [ ] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
-- [ ] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
+- [x] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
+- [x] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
 
 > 📖 Kde hledat: [Struktura dokumentu a webu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents) nebo [HTML Semantic Elements (W3Schools)](https://www.w3schools.com/html/html5_semantic_elements.asp)
 
